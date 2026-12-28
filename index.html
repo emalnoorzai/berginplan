@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bergin Plan — Geleceğin Şehirleri | Şehir ve Bölge Planlama</title>
+  <meta
+    name="description"
+    content="Bergin Plan Proje Danışmanlık San. ve Tic. A.Ş. — A Grubu yetkili şehir planlama, kentsel tasarım, yenilenebilir enerji imar planları, koruma amaçlı planlama ve teknik danışmanlık. Konak, İzmir."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- =========================================================
+       PRELOADER
+       ========================================================= -->
+  <div id="preloader" class="preloader" aria-hidden="false">
+    <div class="preloader-grid" aria-hidden="true"></div>
+    <div class="preloader-accent preloader-accent--one" aria-hidden="true"></div>
+    <div class="preloader-accent preloader-accent--two" aria-hidden="true"></div>
+    <div class="preloader-content">
+      <div class="preloader-kicker">İZMİR · A GRUBU ŞEHİR PLANLAMA</div>
+      <h1 class="preloader-brand">BERGIN PLAN</h1>
+      <p class="preloader-tagline">Geleceğin Şehirleri — Sürdürülebilir gelecek iyi planlamayla başlar.</p>
+      <div class="preloader-bar">
+        <span class="preloader-bar-fill"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       TOP MINIMAL NAVBAR
+       ========================================================= -->
+  <header class="navbar" id="navbar">
+    <a href="#hero" class="brand-lockup" aria-label="Bergin Plan Ana Sayfa">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="2" y="2" width="32" height="32" rx="4" stroke="currentColor" stroke-width="1.6" />
+          <path d="M9 26V10H18.5C21.5 10 23.5 11.6 23.5 14.1C23.5 16 22.3 17.3 20.4 17.8C22.8 18.2 24.4 19.8 24.4 22.1C24.4 24.7 22.2 26 18.8 26H9Z" stroke="currentColor" stroke-width="1.6" />
+          <line x1="9" y1="18" x2="21" y2="18" stroke="currentColor" stroke-width="1.4" />
+          <circle cx="27.5" cy="9.5" r="2" fill="var(--accent)" />
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>BERGIN PLAN</strong>
+        <small>Geleceğin Şehirleri</small>
+      </span>
+    </a>
+
+    <nav class="nav-links" aria-label="Ana Menü">
+      <a href="#hizmetler">Hizmetler</a>
+      <a href="#hakkimizda">Hakkımızda</a>
+      <a href="#projeler">Projeler</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="tel:+902325024352" class="nav-phone">+90 232 502 43 52</a>
+      <button type="button" class="btn-nav-cta" data-open-modal="Genel Planlama Görüşmesi">
+        Görüşme Planla
+      </button>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       FULL-SCREEN 2.5D HERO STAGE (6 SYNCHRONIZED LAYERS)
+       ========================================================= -->
+  <main>
+    <section
+      id="hero"
+      class="hero-stage"
+      aria-label="Bergin Plan Hizmet Vitrini"
+      aria-roledescription="carousel"
+    >
+      <!-- LAYER 1: Theme Background + Atmospheric Lighting -->
+      <div class="stage-layer layer-bg" aria-hidden="true">
+        <div class="bg-gradient"></div>
+        <div class="bg-ambient-glow bg-ambient-glow--primary"></div>
+        <div class="bg-ambient-glow bg-ambient-glow--secondary"></div>
+        <div class="bg-blueprint-grid"></div>
+        <div class="bg-vignette"></div>
+      </div>
+
+      <!-- LAYER 2: Oversized Display Typography Behind Hero Subject -->
+      <div class="stage-layer layer-word" aria-hidden="true">
+        <div class="word-parallax" data-parallax="0.018">
+          <span id="heroBgWord" class="oversized-word">PLANLAMA</span>
+        </div>
+      </div>
+
+      <!-- LAYER 3: Background Floating Accents (Softer, Blurred, Behind Hero) -->
+      <div class="stage-layer layer-accents-bg" aria-hidden="true">
+        <div class="accents-parallax" data-parallax="0.032" id="bgAccentsContainer"></div>
+      </div>
+
+      <!-- LAYER 4: Center Hero Subject Cutout -->
+      <div class="stage-layer layer-hero-subject">
+        <div class="hero-parallax" data-parallax="0.048">
+          <div class="hero-subject-glow" aria-hidden="true"></div>
+          <div class="hero-subject-wrapper" id="heroSubjectWrapper">
+            <img
+              id="heroSubjectImg"
+              class="hero-subject-img"
+              src="assets/planlama-hero.png"
+              alt="İmar ve Stratejik Planlama"
+              draggable="false"
+            />
+          </div>
+          <div class="hero-contact-shadow" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <!-- LAYER 5: Foreground Floating Accents (Sharper, Peripheral, Faster Parallax) -->
+      <div class="stage-layer layer-accents-fg" aria-hidden="true">
+        <div class="accents-parallax" data-parallax="0.085" id="fgAccentsContainer"></div>
+      </div>
+
+      <!-- LAYER 6: Foreground UI Overlay -->
+      <div class="stage-layer layer-ui">
+        <!-- Left Info Panel -->
+        <aside class="info-panel" id="infoPanel" aria-live="polite">
+          <div class="info-eyebrow" id="infoEyebrow">01 · STRATEJİK PLANLAMA</div>
+          <h2 class="info-headline" id="infoHeadline">Üst Ölçekten Uygulamaya İmar Planları</h2>
+          <p class="info-subheadline" id="infoSubheadline">Kentteki fırsatların adaletli dağılımı için bilimsel planlama.</p>
+          <p class="info-description" id="infoDescription">
+            1/100.000 çevre düzeni planlarından 1/1.000 uygulama imar planlarına kadar tüm ölçeklerde onay süreçleri dahil anahtar teslim şehir planlama hizmetleri.
+          </p>
+
+          <ul class="info-pills" id="infoPills" aria-label="Hizmet Özellikleri"></ul>
+
+          <div class="info-footer-row">
+            <div class="info-metric">
+              <span class="metric-label">YETKİ &amp; KAPSAM</span>
+              <strong class="metric-value" id="infoMetric">A Grubu Yetkili · 1/100K – 1/1K</strong>
+            </div>
+            <button type="button" class="btn-primary-cta" id="infoCtaBtn">
+              <span id="infoCtaText">Planlama Görüşmesi Al</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+        </aside>
+
+        <!-- Right Quick-Preview Glassmorphism Panel -->
+        <aside class="preview-panel" aria-label="Hızlı Hizmet Seçici">
+          <div class="preview-header">
+            <span class="preview-kicker">UZMANLIK ALANLARI</span>
+            <span class="preview-badge">İZMİR · TR</span>
+          </div>
+          <ul class="preview-list" id="previewList"></ul>
+          <button
+            type="button"
+            class="preview-quick-btn"
+            data-open-modal="Hızlı Teknik Danışmanlık Talebi"
+          >
+            Projeniz İçin Teklif İsteyin →
+          </button>
+        </aside>
+
+        <!-- Bottom Navigation Bar -->
+        <div class="bottom-nav">
+          <div class="bottom-nav-left">
+            <div class="slide-counter" aria-label="Aktif Slayt">
+              <span id="currentSlideNum">01</span>
+              <span class="counter-sep">/</span>
+              <span id="totalSlidesNum">05</span>
+            </div>
+            <div class="progress-track" aria-hidden="true">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+          </div>
+
+          <div class="bottom-nav-center">
+            <button type="button" class="arrow-btn" id="prevSlideBtn" aria-label="Önceki Hizmet">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+
+            <div class="thumb-selectors" id="thumbSelectors" role="tablist" aria-label="Hizmet Slaytları"></div>
+
+            <button type="button" class="arrow-btn" id="nextSlideBtn" aria-label="Sonraki Hizmet">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="bottom-nav-right">
+            <span class="swipe-hint">Kaydır · Ok Tuşları</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION A — SHOWCASE / CATALOG GRID WITH GIANT MARQUEE
+         ========================================================= -->
+    <section id="hizmetler" class="catalog-section">
+      <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee-track">
+          <span>BERGIN PLAN · GELECEĞİN ŞEHİRLERİ · İMAR PLANLAMA · KENTSEL TASARIM · ENERJİ &amp; KORUMA · </span>
+          <span>BERGIN PLAN · GELECEĞİN ŞEHİRLERİ · İMAR PLANLAMA · KENTSEL TASARIM · ENERJİ &amp; KORUMA · </span>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">HİZMET PORTFÖYÜ</span>
+            <h2 class="section-title">Her Ölçekte Uygulanabilir ve Adil Kent Planlaması</h2>
+          </div>
+          <p class="section-lead">
+            Kamu kurumları, belediyeler, enerji yatırımcıları ve özel sektör projeleri için mevzuata tam uyumlu, bilimsel temelli planlama ve tasarım çözümleri.
+          </p>
+        </div>
+
+        <div class="catalog-grid" id="catalogGrid"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION B — EDITORIAL STATEMENT, TEAM & PROJECTS CREDIBILITY
+         ========================================================= -->
+    <section id="hakkimizda" class="credibility-section">
+      <div class="container">
+        <!-- Editorial Statement -->
+        <div class="editorial-block">
+          <span class="section-eyebrow section-eyebrow--gold">KURUMSAL VİZYON · BERGIN PLAN A.Ş.</span>
+          <blockquote class="editorial-quote">
+            “Kentler gelecekteki yaşam çevremizi şekillendirir. Şehir planları ise kentteki fırsatların herkese adaletli dağılımını sağlayan belgeler olarak üretilmektedir.”
+          </blockquote>
+          <p class="editorial-sub">
+            2017 yılından bu yana 27 yıllık kamu belediyeciliği, uluslararası UNEP / JICA / UIA deneyimi ve A Grubu Şehir Plancılığı yetkisiyle İzmir’den Türkiye’nin dört bir yanına sürdürülebilir planlama çözümleri sunuyoruz.
+          </p>
+        </div>
+
+        <!-- Key Trust Metrics -->
+        <div class="metrics-strip">
+          <div class="trust-stat">
+            <strong>35+ Yıl</strong>
+            <span>Toplam Mesleki &amp; Kamu Planlama Deneyimi</span>
+          </div>
+          <div class="trust-stat">
+            <strong>A Grubu</strong>
+            <span>En Üst Düzey Yetkili Şehir Plancılığı Karnesi</span>
+          </div>
+          <div class="trust-stat">
+            <strong>50+ Proje</strong>
+            <span>Tamamlanan İmar, Enerji (GES/Biyogaz) &amp; Regülatör Planı</span>
+          </div>
+          <div class="trust-stat">
+            <strong>10+ Ülke</strong>
+            <span>UNEP, JICA Tokyo, UIA Kongreleri &amp; Uluslararası Jüri</span>
+          </div>
+        </div>
+
+        <!-- Leadership & Team -->
+        <div class="team-header">
+          <span class="section-eyebrow section-eyebrow--gold">EKİBİMİZ</span>
+          <h3 class="subsection-title">Uluslararası Deneyim, Akademik Disiplin</h3>
+        </div>
+
+        <div class="team-grid">
+          <article class="team-card team-card--featured">
+            <div class="team-role">Yönetim Kurulu Başkanı · Yetkili A Grubu Şehir Plancısı</div>
+            <h4>Beril ÖZALP</h4>
+            <p>
+              1989 ODTÜ Şehir ve Bölge Planlama mezunu. 1991–2011 yılları arasında İzmir Büyükşehir Belediyesi Nazım Plan Müdürlüğü’nde uzman, 2011–2017 arasında Buca Belediyesi’nde Plan ve Proje Müdürü ile Teknik İşlerden Sorumlu Başkan Yardımcısı olarak görev yaptı. UNEP, JICA (Tokyo), Habitat II ve UIA uluslararası platformlarında Türkiye’yi temsil etti.
+            </p>
+            <div class="team-tags">
+              <span>ODTÜ ’89</span>
+              <span>27 Yıl Kamu</span>
+              <span>JICA Tokyo</span>
+              <span>UIA Jüri Üyesi</span>
+            </div>
+            <a href="mailto:beril@berginplan.com" class="team-mail">beril@berginplan.com</a>
+          </article>
+
+          <article class="team-card">
+            <div class="team-role">Yetkili Şehir Plancısı</div>
+            <h4>Ahmet Tunahan ÖZKAN</h4>
+            <p>
+              2022 Dokuz Eylül Üniversitesi Mimarlık Fakültesi Şehir ve Bölge Planlama mezunu. Temmuz 2022’den bu yana Bergin Plan bünyesinde tüm planlama ve kurumsal süreçlerde en yetkili şehir plancısı olarak görev yapmaktadır.
+            </p>
+            <div class="team-tags">
+              <span>DEÜ ’22</span>
+              <span>İmar Süreçleri</span>
+              <span>Plan Koordinasyonu</span>
+            </div>
+            <a href="mailto:tunahan@berginplan.com" class="team-mail">tunahan@berginplan.com</a>
+          </article>
+
+          <article class="team-card">
+            <div class="team-role">Projelerden Sorumlu Şehir Plancısı</div>
+            <h4>Mert YAVAŞ</h4>
+            <p>
+              Dokuz Eylül Üniversitesi Şehir ve Bölge Planlama mezunu. AR-GE odaklı mekansal analiz ve yeni nesil planlama çalışmalarıyla şirket projelerinin teknik yürütülmesinden sorumludur.
+            </p>
+            <div class="team-tags">
+              <span>DEÜ ’26</span>
+              <span>AR-GE</span>
+              <span>Proje Yönetimi</span>
+            </div>
+            <a href="mailto:info@berginplan.com" class="team-mail">info@berginplan.com</a>
+          </article>
+        </div>
+
+        <!-- Real Projects Reference Strip -->
+        <div id="projeler" class="projects-block">
+          <div class="projects-head">
+            <div>
+              <span class="section-eyebrow section-eyebrow--gold">REFERANS PROJELER</span>
+              <h3 class="subsection-title">Tamamlanan ve Devam Eden Çalışmalarımız</h3>
+            </div>
+            <div class="project-filters" role="tablist" aria-label="Proje Kategorileri">
+              <button type="button" class="filter-pill is-active" data-filter="all">Tümü</button>
+              <button type="button" class="filter-pill" data-filter="enerji">Enerji &amp; Altyapı</button>
+              <button type="button" class="filter-pill" data-filter="imar">İmar &amp; Sit Alanı</button>
+              <button type="button" class="filter-pill" data-filter="devam">Devam Eden / Onay</button>
+            </div>
+          </div>
+
+          <div class="projects-grid" id="projectsGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION C — CLOSING CTA & INTERACTIVE ACTION PANEL
+         ========================================================= -->
+    <section id="iletisim" class="closing-cta-section">
+      <div class="container">
+        <div class="closing-cta-card">
+          <div class="closing-cta-copy">
+            <span class="section-eyebrow section-eyebrow--gold">PROJE BAŞLATALIM</span>
+            <h2>Yeni bir planlama için hemen görüşelim</h2>
+            <p>
+              Her aşamada projenizi denetleyebilir, tüm teknik ve hukuki detayları şeffaf biçimde kontrol edebilirsiniz. Konak merkez ofisimizle doğrudan iletişime geçin.
+            </p>
+          </div>
+          <div class="closing-cta-actions">
+            <button
+              type="button"
+              class="btn-closing-primary"
+              data-open-modal="Yeni Proje Başlatma Talebi"
+            >
+              Proje Görüşmesi Başlat →
+            </button>
+            <a href="tel:+902325024352" class="btn-closing-secondary">
+              +90 232 502 43 52
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       SECTION D — MINIMAL FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">BERGIN PLAN</div>
+        <p>
+          Bergin Plan Proje Danışmanlık San. ve Tic. A.Ş.<br />
+          Sürdürülebilir gelecek iyi planlamayla başlar.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h5>Hizmetler</h5>
+        <ul>
+          <li><a href="#hero" data-jump-slide="0">İmar &amp; Stratejik Planlama</a></li>
+          <li><a href="#hero" data-jump-slide="1">Kentsel Tasarım &amp; 3D</a></li>
+          <li><a href="#hero" data-jump-slide="2">Yenilenebilir Enerji (GES/RES)</a></li>
+          <li><a href="#hero" data-jump-slide="3">Koruma, Sit &amp; 6306</a></li>
+          <li><a href="#hero" data-jump-slide="4">Danışmanlık &amp; Gayrimenkul</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>Genel Merkez</h5>
+        <p>
+          Şevket Özçelik Sok, Efes İşhanı<br />
+          No 57/B D:102, 35220 Konak / İzmir
+        </p>
+        <p class="footer-contact-links">
+          <a href="mailto:info@berginplan.com">info@berginplan.com</a><br />
+          <a href="tel:+902325024352">+90 232 502 43 52</a>
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h5>Kurumsal</h5>
+        <ul>
+          <li><a href="#hakkimizda">Hakkımızda &amp; Ekip</a></li>
+          <li><a href="#projeler">Tamamlanan Projeler</a></li>
+          <li><a href="https://berginplan.com/" target="_blank" rel="noopener noreferrer">berginplan.com</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="yearNow">2026</span> Bergin Plan Proje Danışmanlık San. ve Tic. A.Ş. Tüm hakları saklıdır.</span>
+      <div class="footer-legal">
+        <span>KVKK Aydınlatma Metni</span>
+        <span>·</span>
+        <span>Çerez Politikası</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       INTERACTIVE PROJECT INQUIRY MODAL
+       ========================================================= -->
+  <div class="modal-backdrop" id="inquiryModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Pencereyi Kapat">✕</button>
+      <span class="section-eyebrow section-eyebrow--gold">BERGIN PLAN · KONAK, İZMİR</span>
+      <h3 id="modalTitle">Bir Proje Başlatalım</h3>
+      <p class="modal-subtitle">
+        Proje bilgilerinizi iletin; A Grubu şehir planlama ekibimiz en kısa sürede dönüş yapsın.
+      </p>
+
+      <form id="inquiryForm" class="inquiry-form">
+        <!-- Optional: To receive live emails via Web3Forms, add your access_key below -->
+        <!-- <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY" /> -->
+
+        <div class="form-row">
+          <label>
+            <span>İsim Soyisim *</span>
+            <input type="text" name="name" required placeholder="Adınız Soyadınız" />
+          </label>
+          <label>
+            <span>E-Posta Adresi *</span>
+            <input type="email" name="email" required placeholder="ornek@firma.com" />
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label>
+            <span>Telefon</span>
+            <input type="tel" name="phone" placeholder="+90 5XX XXX XX XX" />
+          </label>
+          <label>
+            <span>Hizmet Konusu *</span>
+            <select name="topic" id="modalTopicSelect" required>
+              <option value="İmar & Stratejik Planlama">İmar &amp; Stratejik Planlama</option>
+              <option value="Kentsel Tasarım & 3D Görselleştirme">Kentsel Tasarım &amp; 3D Görselleştirme</option>
+              <option value="Yenilenebilir Enerji (GES / RES / Biyogaz)">Yenilenebilir Enerji (GES / RES / Biyogaz)</option>
+              <option value="Koruma Amaçlı Plan & 6306 Kentsel Dönüşüm">Koruma Amaçlı Plan &amp; 6306 Kentsel Dönüşüm</option>
+              <option value="Gayrimenkul & İmar Hukuku Danışmanlığı">Gayrimenkul &amp; İmar Hukuku Danışmanlığı</option>
+              <option value="Diğer">Diğer</option>
+            </select>
+          </label>
+        </div>
+
+        <label>
+          <span>Proje Detayları (İl / İlçe / Ada-Parsel veya Ölçek) *</span>
+          <textarea name="message" rows="4" required placeholder="Planlama alanınız, ölçek veya danışmanlık ihtiyacınız hakkında kısa bilgi veriniz..."></textarea>
+        </label>
+
+        <label class="checkbox-row">
+          <input type="checkbox" required />
+          <span>KVKK Aydınlatma Metni kapsamında iletişim bilgilerimin işlenmesini kabul ediyorum.</span>
+        </label>
+
+        <button type="submit" class="btn-submit-form" id="formSubmitBtn">
+          Talebi Gönder
+        </button>
+
+        <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
